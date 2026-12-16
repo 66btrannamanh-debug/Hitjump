@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hitjump",
+  "version": "${version}",
+  "name": "Hit Jump",
+  "description": "Khi bị người chơi khác đánh, tự động nhảy như bấm space.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.hitjump.HitJump"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
